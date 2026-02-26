@@ -1,0 +1,18 @@
+{
+  "name": "ljg-xray-skill",
+  "description": "Skill anatomy analyzer using Six-Cut Dissection and Three Powers recursion",
+  "owner": {
+    "name": "lijigang"
+  },
+  "metadata": {
+    "description": "Deconstructs any skill (Claude Code skill, software tool, personal ability, methodology) using the Six-Cut Dissection framework from Nine Essays on Wisdom. Performs six-dimensional analysis (Context, Interface, Gene, Structure, Emergent Property, Application) with Three Powers recursion (Law, Human, Environment), outputs essence formula and ASCII topology in org-mode.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ljg-xray-skill",
+      "source": "./",
+      "description": "Dissect and analyze any skill's internal structure"
+    }
+  ]
+}
